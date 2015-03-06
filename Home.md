@@ -8,4 +8,4 @@ Other Libraries:
 * Portaudio - http://www.portaudio.com
 * Gstreamer (OSS media streaming Implementierung) - http://gstreamer.freedesktop.org
 * Linphone (OSS communication software) - http://www.linphone.org
-* Alos rtaudio, dunno if official repo or not: https://github.com/thestk/rtaudio
+* Also rtaudio, dunno if official repo or not: https://github.com/thestk/rtaudio
