@@ -1,0 +1,21 @@
+#Usage
+The OHMComm-project can be used as a **standalone application** or as a **library** to be included in another application.
+
+
+#Configuration
+Currently there are four ways to configure OHMComm:
+#### User-Input
+This is the default configuration-mode for the standalone version.
+
+If the user-input configuration-mode is selected, OHMComm will prompt the user via the command-line to input desired values (like port, ip-address, etc.) or select an option of available values (like audio-device, audio-procssor, etc.)
+
+#### Parameters
+If the standalone version is run with command-line arguments or the library-version is called with *Parameters*, OHMComm will configure itself from the parameters passed.
+
+For a list of all available parameters and their usage, type `OHMComm -h` or `OHMComm --help` in the command-line.
+
+#### Library
+The library configuration-mode allows for the program to configure the OHMComm-library via configuration-methods.
+
+#### Passive
+When the passive configuration-mode is set, the OHMComm will try to contact the communication-partner (remote program instance) and ask for its configuration. This configuration-mode will guarantee the audio-settings are compatible between both devices or fail if no such compatible settings could be found.
