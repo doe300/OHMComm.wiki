@@ -19,3 +19,6 @@ The library configuration-mode allows for the program to configure the OHMComm-l
 
 #### Passive
 When the passive configuration-mode is set, the OHMComm will try to contact the communication-partner (remote program instance) and ask for its configuration. This configuration-mode will guarantee the audio-settings are compatible between both devices or fail if no such compatible settings could be found.
+
+#### File
+When the file-based configuration-mode is set, OHMComm will read its configuration-values from the specified file.
