@@ -22,3 +22,15 @@ When the passive configuration-mode is set, the OHMComm will try to contact the 
 
 #### File
 When the file-based configuration-mode is set, OHMComm will read its configuration-values from the specified file.
+The configuration-file has the following format:
+
+    #This is a comment
+    key=value
+    #Any string-literal not containing the '='-sign can be used as key
+    #The value is everything from the '='-sign to the end of the line. 
+    #If the value is surrounded by quotation-marks '"', they are discarded
+    some-key="This is a string value, obviously, and the surrounding '"' are not part of the value"
+    #To store an integer, the value must simply be a valid argument for *atoi()*
+    integer-key=12345
+    #Any whitespace before and after the '='-sign is skipped making following a valid configuration
+    some key with whitespaces  =       1234
