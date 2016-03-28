@@ -17,8 +17,8 @@ For a list of all available parameters and their usage, type `OHMComm -h` or `OH
 #### Library
 The library configuration-mode allows for the program to configure the OHMComm-library via configuration-methods.
 
-#### Passive
-When the passive configuration-mode is set, the OHMComm will try to contact the communication-partner (remote program instance) and ask for its configuration. This configuration-mode will guarantee the audio-settings are compatible between both devices or fail if no such compatible settings could be found.
+#### SIP
+This configuration-mode uses the Session Initiation Protocol to negotiate session-parameters. This configuration-mode will guarantee the audio-settings are compatible between both devices or fail if no such compatible settings could be found. Using SIP to negotiate configurations allows for communication with a variety of VoIP-clients. To start SIP-configuration, simply specify the local or remote port used to accept/sent SIP-packages.
 
 #### File
 When the file-based configuration-mode is set, OHMComm will read its configuration-values from the specified file.
